@@ -2,159 +2,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Edu ERP — Role-Aware Campus Operations | Oceanapps Technologies</title>
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <link rel="stylesheet" href="../lib/header/header.css">
-  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
-globalThis.tailwind = globalThis.tailwind || {};
-globalThis.tailwind.config = {
-  darkMode: 'class',
-  theme: {
-    extend: {
-      colors: {
-        'accent': '#727CF5',
-        'accent-deep': '#2F55D4',
-        'accent-soft': '#DDE1FF',
-        'light-primary': '#2F55D4',
-        'light-on-primary': '#FFFFFF',
-        'light-primary-container': '#023ABC',
-        'light-on-primary-container': '#D4DAFF',
-        'light-secondary': '#505C8E',
-        'light-on-secondary': '#FFFFFF',
-        'light-secondary-container': '#DDE1FF',
-        'light-on-secondary-container': '#091747',
-        'light-tertiary': '#006E25',
-        'light-on-tertiary': '#FFFFFF',
-        'light-tertiary-container': '#C7FFC4',
-        'light-on-tertiary-container': '#00390F',
-        'light-error': '#DC3545',
-        'light-on-error': '#FFFFFF',
-        'light-error-container': '#FFDAD6',
-        'light-on-error-container': '#410002',
-        'light-background': '#F8F9FA',
-        'light-on-background': '#212529',
-        'light-surface': '#F8F9FA',
-        'light-surface-container-lowest': '#FFFFFF',
-        'light-surface-container-low': '#F3F2FE',
-        'light-surface-container': '#E8EFF4',
-        'light-surface-container-high': '#E2E1EC',
-        'light-on-surface': '#212529',
-        'light-surface-variant': '#E0E1F3',
-        'light-on-surface-variant': '#444654',
-        'light-outline': '#6C757D',
-        'light-outline-variant': '#C4C5D6',
-        'light-inverse-surface': '#141F31',
-        'light-inverse-on-surface': '#F1F0FB',
-        'dark-primary': '#B7C4FF',
-        'dark-on-primary': '#002583',
-        'dark-primary-container': '#2F55D4',
-        'dark-on-primary-container': '#D4DAFF',
-        'dark-secondary': '#B8C4FD',
-        'dark-on-secondary': '#212D5C',
-        'dark-secondary-container': '#3A4677',
-        'dark-on-secondary-container': '#DDE1FF',
-        'dark-tertiary': '#66DF75',
-        'dark-on-tertiary': '#00390F',
-        'dark-tertiary-container': '#007126',
-        'dark-on-tertiary-container': '#C7FFC4',
-        'dark-error': '#FFB4AB',
-        'dark-on-error': '#690005',
-        'dark-error-container': '#93000A',
-        'dark-on-error-container': '#FFDAD6',
-        'dark-background': '#12131A',
-        'dark-on-background': '#E2E1EC',
-        'dark-surface': '#12131A',
-        'dark-surface-container-lowest': '#0C0E15',
-        'dark-surface-container-low': '#1A1B23',
-        'dark-surface-container': '#1E1F27',
-        'dark-surface-container-high': '#282932',
-        'dark-on-surface': '#E2E1EC',
-        'dark-surface-variant': '#444654',
-        'dark-on-surface-variant': '#C4C5D6',
-        'dark-outline': '#8E90A0',
-        'dark-outline-variant': '#444654',
-        'dark-inverse-surface': '#E2E1EC',
-        'dark-inverse-on-surface': '#2F3038',
-      },
-      borderRadius: {
-        'sm': '4px',
-        'DEFAULT': '8px',
-        'md': '12px',
-        'lg': '16px',
-        'xl': '20px',
-        'full': '9999px',
-      },
-      spacing: {
-        'gutter-xs': '4px',
-        'gutter-sm': '8px',
-        'gutter-md': '16px',
-        'gutter-lg': '24px',
-        'gutter-xl': '32px',
-        'section': '64px',
-        'page-margin': '24px',
-      },
-      fontFamily: {
-        'display': ['"Fraunces"', 'sans-serif'],
-        'headline': ['"Fraunces"', 'sans-serif'],
-        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
-        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
-        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
-        'mono': ['"JetBrains Mono"', 'monospace'],
-      },
-      fontSize: {
-        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '600' }],
-        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
-        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
-        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
-        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
-        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
-        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
-        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
-        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
-        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
-        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
-        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
-        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
-        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
-      },
-      transitionDuration: {
-        'state-change': '150ms',
-        'surface-enter': '220ms',
-        'surface-exit': '150ms',
-      },
-      transitionDelay: {
-        'state-change': '0ms',
-        'surface-enter': '0ms',
-        'surface-exit': '0ms',
-      },
-      transitionTimingFunction: {
-        'state-change': 'ease-out',
-        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
-        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
-      },
-    },
-  },
-};
-if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
-</script>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
-  <style>
-    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
-      display: inline-block;
-      width: 1em;
-      height: 1em;
-      line-height: 1 !important;
-      box-sizing: content-box;
-      overflow: hidden;
-      white-space: nowrap;
-      direction: ltr;
-      vertical-align: middle;
-    }
-    [hidden] { display: none !important; }
-  </style>
+  <script src="../others/scripts/0cdn_tailwindcss_com_plugins_forms_container-queries.js"></script>
+  <script id="tailwind-config" src="../script.js"></script>
+  <link rel="stylesheet" href="../style.css"> 
+  <link href="../others/css/1.css" rel="stylesheet">
+  <link href="../others/css/2.css" rel="stylesheet">
+  <link href="../others/css/3.css" rel="stylesheet">
+  <link href="../others/css/4.css" rel="stylesheet">
+   <link rel="stylesheet" href="../lib/header/header.css">
+       <script src="../lib/header/script.js"></script>
 </head>
 <body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
   <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
@@ -185,7 +41,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                       <p class="oa-hd-product-title">Products</p>
                       <ul class="oa-hd-product-list">
                         <li>
-                          <a href="../products/Edu-ERP.html" class="oa-hd-list-item" style="border-color:#b8c4fd;background-color:#eef2ff;">
+                          <a href="#top" class="oa-hd-list-item" style="border-color:#b8c4fd;background-color:#eef2ff;">
                             <div class="oa-hd-icon-box"><i data-lucide="graduation-cap"style="border-color:#b8c4fd;background-color:#eef2ff;"></i></div>
                             <div class="oa-hd-item-text">
                               <span class="oa-hd-item-title" >Edu ERP</span>
@@ -194,7 +50,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                           </a>
                         </li>
                         <li>
-                          <a href="./products/SkillUp.html" class="oa-hd-list-item">
+                          <a href="./SkillUp.html" class="oa-hd-list-item">
                             <div class="oa-hd-icon-box"><i data-lucide="bar-chart"></i></div>
                             <div class="oa-hd-item-text">
                               <span class="oa-hd-item-title">SkillUp</span>
@@ -203,7 +59,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                           </a>
                         </li>
                         <li>
-                          <a href="./products/LMS.html" class="oa-hd-list-item">
+                          <a href="./LMS.html" class="oa-hd-list-item">
                             <div class="oa-hd-icon-box"><i data-lucide="book-open"></i></div>
                             <div class="oa-hd-item-text">
                               <span class="oa-hd-item-title">LMS</span>
@@ -235,7 +91,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                           </a>
                         </li>
                         <li>
-                          <a href="#" class="oa-hd-list-item">
+                          <a href="../Services/Industrial-Tracking.html" class="oa-hd-list-item">
                             <div class="oa-hd-icon-box"><i data-lucide="scan-line"></i></div>
                             <div class="oa-hd-item-text">
                               <span class="oa-hd-item-title">Industrial Tracking</span>
@@ -244,7 +100,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
                           </a>
                         </li>
                         <li>
-                          <a href="#" class="oa-hd-list-item">
+                          <a href="../Services/Custom-Hardware.html" class="oa-hd-list-item">
                             <div class="oa-hd-icon-box"><i data-lucide="cpu"></i></div>
                             <div class="oa-hd-item-text">
                               <span class="oa-hd-item-title">Custom Hardware &amp; IoT</span>
@@ -310,7 +166,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             </div>
 
             <div class="flex flex-wrap items-center gap-gutter-sm">
-              <a href="#collaborations" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+              <a href="../Pages/Contact.html" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
                 <span data-design-text-token="label-lg">Request Live Demo</span>
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
               </a>
@@ -1064,7 +920,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </p>
             </div>
             <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
-              <a href="#contact" class="inline-flex items-center gap-2 px-5 py-3 rounded bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <a href="../Pages/Contact.html" class="inline-flex items-center gap-2 px-5 py-3 rounded bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container-low transition-colors duration-state-change">
                 <span data-design-text-token="label-lg">Book 30-Min Demo</span>
                 <span class="material-symbols-outlined text-[18px]" aria-hidden="true">calendar_today</span>
               </a>
