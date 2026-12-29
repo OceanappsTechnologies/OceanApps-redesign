@@ -1,0 +1,842 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Center — Oceanapps Technologies</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#727CF5',
+        'accent-deep': '#2F55D4',
+        'accent-soft': '#DDE1FF',
+        'light-primary': '#2F55D4',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#023ABC',
+        'light-on-primary-container': '#D4DAFF',
+        'light-secondary': '#505C8E',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DDE1FF',
+        'light-on-secondary-container': '#091747',
+        'light-tertiary': '#006E25',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#C7FFC4',
+        'light-on-tertiary-container': '#00390F',
+        'light-error': '#DC3545',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#212529',
+        'light-surface': '#F8F9FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F2FE',
+        'light-surface-container': '#E8EFF4',
+        'light-surface-container-high': '#E2E1EC',
+        'light-on-surface': '#212529',
+        'light-surface-variant': '#E0E1F3',
+        'light-on-surface-variant': '#444654',
+        'light-outline': '#6C757D',
+        'light-outline-variant': '#C4C5D6',
+        'light-inverse-surface': '#141F31',
+        'light-inverse-on-surface': '#F1F0FB',
+        'dark-primary': '#B7C4FF',
+        'dark-on-primary': '#002583',
+        'dark-primary-container': '#2F55D4',
+        'dark-on-primary-container': '#D4DAFF',
+        'dark-secondary': '#B8C4FD',
+        'dark-on-secondary': '#212D5C',
+        'dark-secondary-container': '#3A4677',
+        'dark-on-secondary-container': '#DDE1FF',
+        'dark-tertiary': '#66DF75',
+        'dark-on-tertiary': '#00390F',
+        'dark-tertiary-container': '#007126',
+        'dark-on-tertiary-container': '#C7FFC4',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#12131A',
+        'dark-on-background': '#E2E1EC',
+        'dark-surface': '#12131A',
+        'dark-surface-container-lowest': '#0C0E15',
+        'dark-surface-container-low': '#1A1B23',
+        'dark-surface-container': '#1E1F27',
+        'dark-surface-container-high': '#282932',
+        'dark-on-surface': '#E2E1EC',
+        'dark-surface-variant': '#444654',
+        'dark-on-surface-variant': '#C4C5D6',
+        'dark-outline': '#8E90A0',
+        'dark-outline-variant': '#444654',
+        'dark-inverse-surface': '#E2E1EC',
+        'dark-inverse-on-surface': '#2F3038',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation (Matched App Shell) -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-6xl mx-auto px-gutter-lg h-16 flex items-center justify-between gap-gutter-lg">
+        <a href="../oceanapps-home-v4/OceanappsHomeV4.html" class="inline-flex items-center text-light-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+          <img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhLS0gQ3JlYXRlZCB3aXRoIElua3NjYXBlIChodHRwOi8vd3d3Lmlua3NjYXBlLm9yZy8pIC0tPgoKPHN2ZwogICB3aWR0aD0iNDEuNjg3ODEzbW0iCiAgIGhlaWdodD0iNy4wNzkzMjg1bW0iCiAgIHZpZXdCb3g9IjAgMCA0MS42ODc4MTMgNy4wNzkzMjg1IgogICB2ZXJzaW9uPSIxLjEiCiAgIGlkPSJzdmcxIgogICBpbmtzY2FwZTp2ZXJzaW9uPSIxLjMuMiAoMDkxZTIwZSwgMjAyMy0xMS0yNSwgY3VzdG9tKSIKICAgc29kaXBvZGk6ZG9jbmFtZT0ib2Fsb2dvIGVtYi5zdmciCiAgIHhtbG5zOmlua3NjYXBlPSJodHRwOi8vd3d3Lmlua3NjYXBlLm9yZy9uYW1lc3BhY2VzL2lua3NjYXBlIgogICB4bWxuczpzb2RpcG9kaT0iaHR0cDovL3NvZGlwb2RpLnNvdXJjZWZvcmdlLm5ldC9EVEQvc29kaXBvZGktMC5kdGQiCiAgIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIKICAgeG1sbnM6c3ZnPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CiAgPHNvZGlwb2RpOm5hbWVkdmlldwogICAgIGlkPSJuYW1lZHZpZXcxIgogICAgIHBhZ2Vjb2xvcj0iI2ZmZmZmZiIKICAgICBib3JkZXJjb2xvcj0iI2VlZWVlZSIKICAgICBib3JkZXJvcGFjaXR5PSIxIgogICAgIGlua3NjYXBlOnNob3dwYWdlc2hhZG93PSIwIgogICAgIGlua3NjYXBlOnBhZ2VvcGFjaXR5PSIwIgogICAgIGlua3NjYXBlOnBhZ2VjaGVja2VyYm9hcmQ9IjAiCiAgICAgaW5rc2NhcGU6ZGVza2NvbG9yPSIjNTA1MDUwIgogICAgIGlua3NjYXBlOmRvY3VtZW50LXVuaXRzPSJtbSIKICAgICBpbmtzY2FwZTp6b29tPSIzLjkxNTYzMzUiCiAgICAgaW5rc2NhcGU6Y3g9Ijg2LjE5Mjk0OSIKICAgICBpbmtzY2FwZTpjeT0iMzAuNzc0MDc1IgogICAgIGlua3NjYXBlOndpbmRvdy13aWR0aD0iMTkyMCIKICAgICBpbmtzY2FwZTp3aW5kb3ctaGVpZ2h0PSI5OTEiCiAgICAgaW5rc2NhcGU6d2luZG93LXg9Ii05IgogICAgIGlua3NjYXBlOndpbmRvdy15PSItOSIKICAgICBpbmtzY2FwZTp3aW5kb3ctbWF4aW1pemVkPSIxIgogICAgIGlua3NjYXBlOmN1cnJlbnQtbGF5ZXI9ImxheWVyMSIgLz4KICA8ZGVmcwogICAgIGlkPSJkZWZzMSI+CiAgICA8cmVjdAogICAgICAgeD0iMzI2Ljg5NDc0IgogICAgICAgeT0iMTExLjM0ODUyIgogICAgICAgd2lkdGg9IjIzOS4wNDE3OCIKICAgICAgIGhlaWdodD0iNDEuODgzMzg5IgogICAgICAgaWQ9InJlY3QyLTYtNyIgLz4KICAgIDxyZWN0CiAgICAgICB4PSIzMjYuODk0NzQiCiAgICAgICB5PSIxMTEuMzQ4NTIiCiAgICAgICB3aWR0aD0iMjM5LjA0MTc4IgogICAgICAgaGVpZ2h0PSI0MS44ODMzODkiCiAgICAgICBpZD0icmVjdDMtOC05IiAvPgogICAgPHJlY3QKICAgICAgIHg9IjMyNi44OTQ3NCIKICAgICAgIHk9IjExMS4zNDg1MiIKICAgICAgIHdpZHRoPSIyMzkuMDQxNzgiCiAgICAgICBoZWlnaHQ9IjQxLjg4MzM4OSIKICAgICAgIGlkPSJyZWN0MSIgLz4KICAgIDxyZWN0CiAgICAgICB4PSIzMjYuODk0NzQiCiAgICAgICB5PSIxMTEuMzQ4NTIiCiAgICAgICB3aWR0aD0iMjM5LjA0MTc4IgogICAgICAgaGVpZ2h0PSI0MS44ODMzODkiCiAgICAgICBpZD0icmVjdDMiIC8+CiAgPC9kZWZzPgogIDxnCiAgICAgaW5rc2NhcGU6bGFiZWw9IkxheWVyIDEiCiAgICAgaW5rc2NhcGU6Z3JvdXBtb2RlPSJsYXllciIKICAgICBpZD0ibGF5ZXIxIgogICAgIHRyYW5zZm9ybT0idHJhbnNsYXRlKC04MC40MzMzMywtODcuODQxNjY2KSI+CiAgICA8ZwogICAgICAgaWQ9ImxheWVyMS05LTAtNiIKICAgICAgIHRyYW5zZm9ybT0ibWF0cml4KDAuMTI3OTU5MjksMCwwLDAuMTI3OTU5MjksODAuNDMzMzMsODcuODQxNjY2KSIKICAgICAgIGlua3NjYXBlOmV4cG9ydC1maWxlbmFtZT0iLi5cLi5cLi5cLi5cLi5cUGljdHVyZXNcb2Fsb2dvaW1nLnBuZyIKICAgICAgIGlua3NjYXBlOmV4cG9ydC14ZHBpPSIyNDUuNjE2MjMiCiAgICAgICBpbmtzY2FwZTpleHBvcnQteWRwaT0iMjQ1LjYxNjIzIj4KICAgICAgPHBhdGgKICAgICAgICAgZD0iTSAyNy4yNzQ4OTQsMC4wMDE2NjI0OSBBIDI3LjU5MTY4MSwyNy41OTE2ODEgMCAwIDAgMC4wMDE2MjQzMiwyNy44OTA5MTIgMjcuNTkxNjgxLDI3LjU5MTY4MSAwIDAgMCAxMi40OTEzMDEsNTAuNjQ1NTkyIFYgMzcuMzE2MTgyIEEgMTcuNzQ5MDIsMTcuNzQ5MDIgMCAwIDEgOS44MTIzOTQzLDI4LjE4MjM3MiAxNy43NDkwMiwxNy43NDkwMiAwIDAgMSAyNy4zNTcwNiwxMC4yNDE4NjIgMTcuNzQ5MDIsMTcuNzQ5MDIgMCAwIDEgNDQuNzU3MDIsMjMuODI3NTkyIGwgNS45NTAwMiwtMTEuMjgwNDUgQSAyNy41OTE2ODEsMjcuNTkxNjgxIDAgMCAwIDI3LjI3NDg5NCwwLjAwMTY2MjQ5IFoiCiAgICAgICAgIHN0eWxlPSJmaWxsOiMxNjkyZjI7ZmlsbC1vcGFjaXR5OjE7c3Ryb2tlOm5vbmU7c3Ryb2tlLXdpZHRoOjAuMTtzdHJva2Utb3BhY2l0eToxO3BhaW50LW9yZGVyOmZpbGwgbWFya2VycyBzdHJva2UiCiAgICAgICAgIGlkPSJwYXRoNC0xLTYiIC8+CiAgICAgIDxwYXRoCiAgICAgICAgIGQ9Im0gNTguMTMxOTEsMS4zNjk1MzI1IC04Ljk0OTg0LDE4LjI0NDM2OTUgLTguNDA5MjkxLDE3LjIwMTAxIGMgMCwwIC00LjM5NTg4OCw3LjgzNjUyIC0xMi45NDg1NjQsOC4zOTk0OSAtNi4xMTMwNjMsMC40MDIzOCAtMTMuODU2MDAyLC01LjcyNDIgLTEzLjg1NjAwMiwtNS43MjQyIGwgMC4wOTU2LDExLjcwNjI3IGMgNC4xNjQ2NSwyLjM5MTQgOC4xMjc2NSw0LjI4NTM1IDE0LjIzODQwOCw0LjExODA5IDMuNjIwODM4LC0wLjA5OTEgNi42NzE4NzQsLTAuMzgwOTYgOS42NTE2MDksLTEuNzc3MTUgMS45MjcxMSwtMC44MDkxMyAzLjg1MzkyMywtMi4wNzM0MyA1Ljc4MTAzLC0zLjc3NDQ1IDEuOTA0MTgsLTEuODc2NjMgMy42Njc4OSwtMy44NTg4MiA1LjA2NDgxLC02LjExNTkgMy44MDM4LC03LjEzNjQ0IDYuMzA3MiwtMTQuMTU2MyA5LjI2NTA3LC0yMS4zNTczNiBsIDUuMzczODMsMTEuOTE5MTcgaCA5LjczMDE1IHoiCiAgICAgICAgIHN0eWxlPSJmaWxsOiMxNjJhMzU7ZmlsbC1vcGFjaXR5OjE7c3Ryb2tlOm5vbmU7c3Ryb2tlLXdpZHRoOjAuMTtwYWludC1vcmRlcjpmaWxsIG1hcmtlcnMgc3Ryb2tlIgogICAgICAgICBpZD0icGF0aDktMS04IiAvPgogICAgICA8cmVjdAogICAgICAgICBzdHlsZT0iZmlsbDojMTYyYTM1O2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lO3N0cm9rZS13aWR0aDowLjEwNDQ3MztzdHJva2UtZGFzaGFycmF5Om5vbmU7c3Ryb2tlLW9wYWNpdHk6MTtwYWludC1vcmRlcjpmaWxsIG1hcmtlcnMgc3Ryb2tlIgogICAgICAgICBpZD0icmVjdDYtMS05IgogICAgICAgICB3aWR0aD0iMTAuNDUzMDYyIgogICAgICAgICBoZWlnaHQ9IjExLjM1NzY2IgogICAgICAgICB4PSI0OC4wNTEyNDMiCiAgICAgICAgIHk9IjQ3Ljg4Mzk4IgogICAgICAgICB0cmFuc2Zvcm09Im1hdHJpeCgxLDAsMC40MDA3MTE1OCwwLjkxNjIwNDI1LDAsMCkiIC8+CiAgICAgIDxyZWN0CiAgICAgICAgIHN0eWxlPSJmaWxsOiMwMDAxMDE7ZmlsbC1vcGFjaXR5OjE7c3Ryb2tlOm5vbmU7c3Ryb2tlLXdpZHRoOjAuMTA0NTA5O3N0cm9rZS1kYXNoYXJyYXk6bm9uZTtzdHJva2Utb3BhY2l0eToxO3BhaW50LW9yZGVyOmZpbGwgbWFya2VycyBzdHJva2UiCiAgICAgICAgIGlkPSJyZWN0Ny05LTkiCiAgICAgICAgIHdpZHRoPSIxMC40NTMwNjIiCiAgICAgICAgIGhlaWdodD0iMS42MDIzOTYxIgogICAgICAgICB4PSI0Ny45MTExNDQiCiAgICAgICAgIHk9IjQ0LjU2ODkxMyIKICAgICAgICAgdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAuNDAyMTM3ODIsMC45MTU1NzkxNSwwLDApIiAvPgogICAgICA8cmVjdAogICAgICAgICBzdHlsZT0iZmlsbDojMGY1MThhO2ZpbGwtb3BhY2l0eToxO3N0cm9rZTpub25lO3N0cm9rZS13aWR0aDowLjEwNDUwOTtzdHJva2UtZGFzaGFycmF5Om5vbmU7c3Ryb2tlLW9wYWNpdHk6MTtwYWludC1vcmRlcjpmaWxsIG1hcmtlcnMgc3Ryb2tlIgogICAgICAgICBpZD0icmVjdDgtNi05IgogICAgICAgICB3aWR0aD0iMTAuNDUzMDYyIgogICAgICAgICBoZWlnaHQ9IjEuNjAyMzk2MSIKICAgICAgICAgeD0iNDcuOTQyMjA3IgogICAgICAgICB5PSI0Mi4wNTk2NjYiCiAgICAgICAgIHRyYW5zZm9ybT0ibWF0cml4KDEsMCwwLjQwMjEzNzgyLDAuOTE1NTc5MTUsMCwwKSIgLz4KICAgICAgPHJlY3QKICAgICAgICAgc3R5bGU9ImZpbGw6IzE2OTJmMjtmaWxsLW9wYWNpdHk6MTtzdHJva2U6bm9uZTtzdHJva2Utd2lkdGg6MC4xMDQ1MDk7c3Ryb2tlLWRhc2hhcnJheTpub25lO3N0cm9rZS1vcGFjaXR5OjE7cGFpbnQtb3JkZXI6ZmlsbCBtYXJrZXJzIHN0cm9rZSIKICAgICAgICAgaWQ9InJlY3Q5LTktMiIKICAgICAgICAgd2lkdGg9IjEwLjQ1MzA2MiIKICAgICAgICAgaGVpZ2h0PSIxLjYwMjM5NjEiCiAgICAgICAgIHg9IjQ4LjA2MDIwNyIKICAgICAgICAgeT0iMzkuMjc5NTMiCiAgICAgICAgIHRyYW5zZm9ybT0ibWF0cml4KDEsMCwwLjQwMjEzNzgyLDAuOTE1NTc5MTUsMCwwKSIgLz4KICAgIDwvZz4KICAgIDxwYXRoCiAgICAgICBzdHlsZT0iZm9udC13ZWlnaHQ6Ym9sZDtmb250LXNpemU6MTZweDtsaW5lLWhlaWdodDoxLjI7Zm9udC1mYW1pbHk6J0NlbnR1cnkgR290aGljJzstaW5rc2NhcGUtZm9udC1zcGVjaWZpY2F0aW9uOidDZW50dXJ5IEdvdGhpYyBCb2xkJztsZXR0ZXItc3BhY2luZzowLjIxMDE2cHg7d2hpdGUtc3BhY2U6cHJlO3N0cm9rZS1saW5lY2FwOnJvdW5kO3BhaW50LW9yZGVyOmZpbGwgbWFya2VycyBzdHJva2UiCiAgICAgICBkPSJtIDMzMy42MzY3MiwxMTMuNjkyNCBxIDIuNDM3NSwwIDQuMTg3NSwxLjc2NTYzIDEuNzU3ODEsMS43NjU2MiAxLjc1NzgxLDQuMzA0NjggMCwyLjUxNTYzIC0xLjczNDM3LDQuMjU3ODIgLTEuNzI2NTcsMS43NDIxOCAtNC4xOTUzMiwxLjc0MjE4IC0yLjU4NTkzLDAgLTQuMjk2ODcsLTEuNzg5MDYgLTEuNzEwOTQsLTEuNzg5MDYgLTEuNzEwOTQsLTQuMjUgMCwtMS42NDg0NCAwLjc5Njg4LC0zLjAzMTI1IDAuNzk2ODcsLTEuMzgyODEgMi4xODc1LC0yLjE4NzUgMS4zOTg0MywtMC44MTI1IDMuMDA3ODEsLTAuODEyNSB6IG0gLTAuMDIzNCwyLjE0MDYzIHEgLTEuNTkzNzUsMCAtMi42Nzk2OSwxLjEwOTM3IC0xLjA4NTkzLDEuMTA5MzggLTEuMDg1OTMsMi44MjAzMSAwLDEuOTA2MjUgMS4zNjcxOCwzLjAxNTYzIDEuMDYyNSwwLjg2NzE5IDIuNDM3NSwwLjg2NzE5IDEuNTU0NjksMCAyLjY0ODQ0LC0xLjEyNSAxLjA5Mzc1LC0xLjEyNSAxLjA5Mzc1LC0yLjc3MzQ0IDAsLTEuNjQwNjMgLTEuMTAxNTYsLTIuNzczNDQgLTEuMTAxNTYsLTEuMTQwNjIgLTIuNjc5NjksLTEuMTQwNjIgeiBtIDE4LjgwMzkxLDAuMTcxODcgLTEuNTMxMjUsMS40NjA5NCBxIC0xLjU2MjUsLTEuNjQ4NDQgLTMuNTE1NjIsLTEuNjQ4NDQgLTEuNjQ4NDQsMCAtMi43ODEyNSwxLjEyNSAtMS4xMjUsMS4xMjUgLTEuMTI1LDIuNzczNDQgMCwxLjE0ODQ0IDAuNSwyLjAzOTA2IDAuNSwwLjg5MDYzIDEuNDE0MDYsMS4zOTg0NCAwLjkxNDA2LDAuNTA3ODEgMi4wMzEyNSwwLjUwNzgxIDAuOTUzMTIsMCAxLjc0MjE5LC0wLjM1MTU2IDAuNzg5MDYsLTAuMzU5MzggMS43MzQzNywtMS4yOTY4OCBsIDEuNDg0MzgsMS41NDY4OCBxIC0xLjI3MzQ0LDEuMjQyMTkgLTIuNDA2MjUsMS43MjY1NiAtMS4xMzI4MiwwLjQ3NjU2IC0yLjU4NTk0LDAuNDc2NTYgLTIuNjc5NjksMCAtNC4zOTA2MywtMS42OTUzMSAtMS43MDMxMiwtMS43MDMxMiAtMS43MDMxMiwtNC4zNTkzNyAwLC0xLjcxODc1IDAuNzczNDQsLTMuMDU0NjkgMC43ODEyNSwtMS4zMzU5NCAyLjIyNjU2LC0yLjE0ODQ0IDEuNDUzMTIsLTAuODEyNSAzLjEyNSwtMC44MTI1IDEuNDIxODcsMCAyLjczNDM3LDAuNjAxNTYgMS4zMjAzMiwwLjYwMTU3IDIuMjczNDQsMS43MTA5NCB6IG0gMi4xMzIwNCwtMi4wMjM0NCBoIDYuMjczNDMgdiAyLjE0MDYzIGggLTQuMTAxNTYgdiAyLjA3ODEyIGggNC4xMDE1NiB2IDIuMTAxNTcgaCAtNC4xMDE1NiB2IDMuMDIzNDMgaCA0LjEwMTU2IHYgMi4xNDg0NCBoIC02LjI3MzQzIHogbSAxMi4wMjI2NiwwIGggMi4yMTg3NSBsIDQuNDIxODcsMTEuNDkyMTkgaCAtMi4yNzM0MyBsIC0wLjg5ODQ0LC0yLjM2NzE5IGggLTQuNjg3NSBsIC0wLjkzNzUsMi4zNjcxOSBoIC0yLjI3MzQ0IHogbSAxLjEyNSwzLjA0Njg4IC0xLjUzMTI1LDMuOTQ1MzEgaCAzLjA1NDY5IHogbSA3LjQyODkxLC0zLjA0Njg4IGggMi4wOTM3NSBsIDQuOTI5NjgsNy41NjI1IHYgLTcuNTYyNSBoIDIuMTg3NSB2IDExLjQ5MjE5IGggLTIuMTAxNTYgbCAtNC45MjE4NywtNy41MzkwNiB2IDcuNTM5MDYgaCAtMi4xODc1IHogbSAxNS41MzgyOCwwIGggMi4yMTg3NSBsIDQuNDIxODgsMTEuNDkyMTkgaCAtMi4yNzM0NCBsIC0wLjg5ODQ0LC0yLjM2NzE5IGggLTQuNjg3NSBsIC0wLjkzNzUsMi4zNjcxOSBoIC0yLjI3MzQ0IHogbSAxLjEyNSwzLjA0Njg4IC0xLjUzMTI1LDMuOTQ1MzEgaCAzLjA1NDY5IHogbSA3LjQxMzI5LC0zLjA0Njg4IGggMi4zMjAzMSBxIDEuODgyODEsMCAyLjcxMDk0LDAuMzUxNTcgMC44MzU5NCwwLjM0Mzc1IDEuMzEyNSwxLjEyNSAwLjQ4NDM3LDAuNzczNDMgMC40ODQzNywxLjg1OTM3IDAsMS4yMDMxMyAtMC42MzI4MSwyIC0wLjYyNSwwLjc5Njg4IC0xLjcwMzEyLDEuMTA5MzggLTAuNjMyODIsMC4xNzk2OCAtMi4zMDQ2OSwwLjE3OTY4IHYgNC44NjcxOSBoIC0yLjE4NzUgeiBtIDIuMTg3NSw0LjQ5MjE5IGggMC42OTUzMSBxIDAuODIwMzEsMCAxLjE0MDYzLC0wLjExNzE5IDAuMzIwMzEsLTAuMTE3MTggMC41LC0wLjM4MjgxIDAuMTg3NSwtMC4yNzM0NCAwLjE4NzUsLTAuNjU2MjUgMCwtMC42NjQwNiAtMC41MTU2MywtMC45Njg3NSAtMC4zNzUsLTAuMjI2NTYgLTEuMzkwNjIsLTAuMjI2NTYgaCAtMC42MTcxOSB6IG0gNi45ODM2LC00LjQ5MjE5IGggMi4zMjAzMSBxIDEuODgyODEsMCAyLjcxMDk0LDAuMzUxNTcgMC44MzU5MywwLjM0Mzc1IDEuMzEyNSwxLjEyNSAwLjQ4NDM3LDAuNzczNDMgMC40ODQzNywxLjg1OTM3IDAsMS4yMDMxMyAtMC42MzI4MSwyIC0wLjYyNSwwLjc5Njg4IC0xLjcwMzEzLDEuMTA5MzggLTAuNjMyODEsMC4xNzk2OCAtMi4zMDQ2OCwwLjE3OTY4IHYgNC44NjcxOSBoIC0yLjE4NzUgeiBtIDIuMTg3NSw0LjQ5MjE5IGggMC42OTUzMSBxIDAuODIwMzEsMCAxLjE0MDYyLC0wLjExNzE5IDAuMzIwMzIsLTAuMTE3MTggMC41LC0wLjM4MjgxIDAuMTg3NSwtMC4yNzM0NCAwLjE4NzUsLTAuNjU2MjUgMCwtMC42NjQwNiAtMC41MTU2MiwtMC45Njg3NSAtMC4zNzUsLTAuMjI2NTYgLTEuMzkwNjMsLTAuMjI2NTYgaCAtMC42MTcxOCB6IG0gMTMuMDE0ODQsLTIuOTI5NjkgLTEuNjE3MTgsMS40Mjk2OSBxIC0wLjg1MTU3LC0xLjE4NzUgLTEuNzM0MzgsLTEuMTg3NSAtMC40Mjk2OSwwIC0wLjcwMzEyLDAuMjM0MzggLTAuMjczNDQsMC4yMjY1NiAtMC4yNzM0NCwwLjUxNTYyIDAsMC4yODkwNiAwLjE5NTMxLDAuNTQ2ODggMC4yNjU2MywwLjM0Mzc1IDEuNjAxNTYsMS40NzY1NiAxLjI1LDEuMDQ2ODcgMS41MTU2MywxLjMyMDMxIDAuNjY0MDYsMC42NzE4OCAwLjkzNzUsMS4yODkwNiAwLjI4MTI1LDAuNjA5MzggMC4yODEyNSwxLjMzNTk0IDAsMS40MTQwNiAtMC45NzY1NiwyLjMzNTk0IC0wLjk3NjU3LDAuOTIxODcgLTIuNTQ2ODgsMC45MjE4NyAtMS4yMjY1NiwwIC0yLjE0MDYyLC0wLjYwMTU2IC0wLjkwNjI1LC0wLjYwMTU2IC0xLjU1NDY5LC0xLjg5MDYyIGwgMS44MzU5NCwtMS4xMDkzOCBxIDAuODI4MTIsMS41MjM0NCAxLjkwNjI1LDEuNTIzNDQgMC41NjI1LDAgMC45NDUzMSwtMC4zMjgxMyAwLjM4MjgxLC0wLjMyODEyIDAuMzgyODEsLTAuNzU3ODEgMCwtMC4zOTA2MiAtMC4yODkwNiwtMC43ODEyNSAtMC4yODkwNiwtMC4zOTA2MiAtMS4yNzM0NCwtMS4xOTUzMSAtMS44NzUsLTEuNTMxMjUgLTIuNDIxODcsLTIuMzU5MzggLTAuNTQ2ODgsLTAuODM1OTMgLTAuNTQ2ODgsLTEuNjY0MDYgMCwtMS4xOTUzMSAwLjkwNjI1LC0yLjA0Njg3IDAuOTE0MDYsLTAuODU5MzggMi4yNSwtMC44NTkzOCAwLjg1OTM4LDAgMS42MzI4MSwwLjM5ODQ0IDAuNzgxMjUsMC4zOTg0NCAxLjY4NzUsMS40NTMxMiB6IgogICAgICAgaWQ9InRleHQxLTktMyIKICAgICAgIHRyYW5zZm9ybT0ibWF0cml4KDAuMzEwNjc3NTMsMCwwLDAuMzEwNjc3NTMsLTEwLjA1NDMxLDUyLjc5NzkxMikiCiAgICAgICBhcmlhLWxhYmVsPSJPQ0VBTkFQUFMiIC8+CiAgICA8cGF0aAogICAgICAgc3R5bGU9ImZpbGw6bm9uZTtmaWxsLW9wYWNpdHk6MTtzdHJva2U6IzAwMDAwMDtzdHJva2Utd2lkdGg6MC4yMDk0NzE7c3Ryb2tlLWxpbmVjYXA6cm91bmQ7c3Ryb2tlLWRhc2hhcnJheTpub25lO3N0cm9rZS1vcGFjaXR5OjE7cGFpbnQtb3JkZXI6ZmlsbCBtYXJrZXJzIHN0cm9rZSIKICAgICAgIGQ9Im0gOTIuMTI2MTksOTIuMzI2OTk2IGggMjkuNTY3NzUiCiAgICAgICBpZD0icGF0aDItOC0wIgogICAgICAgc29kaXBvZGk6bm9kZXR5cGVzPSJjYyIgLz4KICAgIDxwYXRoCiAgICAgICBzdHlsZT0iZm9udC13ZWlnaHQ6Ym9sZDtmb250LXNpemU6MTZweDtsaW5lLWhlaWdodDoxLjI7Zm9udC1mYW1pbHk6J0NlbnR1cnkgR290aGljJzstaW5rc2NhcGUtZm9udC1zcGVjaWZpY2F0aW9uOidDZW50dXJ5IEdvdGhpYyBCb2xkJztsZXR0ZXItc3BhY2luZzotMC4wODU4OTRweDt3aGl0ZS1zcGFjZTpwcmU7c3Ryb2tlLWxpbmVjYXA6cm91bmQ7cGFpbnQtb3JkZXI6ZmlsbCBtYXJrZXJzIHN0cm9rZSIKICAgICAgIGQ9Im0gMzI3LjA3NDIyLDExMy45ODE0NiBoIDYuMzUxNTYgdiAyLjE1NjI1IGggLTIuMDkzNzUgdiA5LjMzNTk0IGggLTIuMjE4NzUgdiAtOS4zMzU5NCBoIC0yLjAzOTA2IHogbSA3Ljc3MzQ4LDAgaCA2LjI3MzQ0IHYgMi4xNDA2MyBoIC00LjEwMTU3IHYgMi4wNzgxMiBoIDQuMTAxNTcgdiAyLjEwMTU3IGggLTQuMTAxNTcgdiAzLjAyMzQzIGggNC4xMDE1NyB2IDIuMTQ4NDQgaCAtNi4yNzM0NCB6IG0gMTguNzg5MTEsMi4wMjM0NCAtMS41MzEyNSwxLjQ2MDk0IHEgLTEuNTYyNSwtMS42NDg0NCAtMy41MTU2MywtMS42NDg0NCAtMS42NDg0NCwwIC0yLjc4MTI1LDEuMTI1IC0xLjEyNSwxLjEyNSAtMS4xMjUsMi43NzM0NCAwLDEuMTQ4NDQgMC41LDIuMDM5MDYgMC41LDAuODkwNjMgMS40MTQwNiwxLjM5ODQ0IDAuOTE0MDcsMC41MDc4MSAyLjAzMTI1LDAuNTA3ODEgMC45NTMxMywwIDEuNzQyMTksLTAuMzUxNTYgMC43ODkwNiwtMC4zNTkzOCAxLjczNDM4LC0xLjI5Njg4IGwgMS40ODQzNywxLjU0Njg4IHEgLTEuMjczNDQsMS4yNDIxOSAtMi40MDYyNSwxLjcyNjU2IC0xLjEzMjgxLDAuNDc2NTYgLTIuNTg1OTQsMC40NzY1NiAtMi42Nzk2OCwwIC00LjM5MDYyLC0xLjY5NTMxIC0xLjcwMzEzLC0xLjcwMzEyIC0xLjcwMzEzLC00LjM1OTM3IDAsLTEuNzE4NzUgMC43NzM0NCwtMy4wNTQ2OSAwLjc4MTI1LC0xLjMzNTk0IDIuMjI2NTYsLTIuMTQ4NDQgMS40NTMxMywtMC44MTI1IDMuMTI1LC0wLjgxMjUgMS40MjE4OCwwIDIuNzM0MzgsMC42MDE1NiAxLjMyMDMxLDAuNjAxNTcgMi4yNzM0NCwxLjcxMDk0IHogbSAxLjgyMDM1LC0yLjAyMzQ0IGggMi4yMTg3NSB2IDQuMzM1OTQgaCAzLjg0Mzc1IHYgLTQuMzM1OTQgaCAyLjIxMDk0IHYgMTEuNDkyMTkgaCAtMi4yMTA5NCB2IC01LjAzOTA2IGggLTMuODQzNzUgdiA1LjAzOTA2IGggLTIuMjE4NzUgeiBtIDEwLjgxMjU1LDAgaCAyLjA5Mzc1IGwgNC45Mjk2OCw3LjU2MjUgdiAtNy41NjI1IGggMi4xODc1IHYgMTEuNDkyMTkgaCAtMi4xMDE1NiBsIC00LjkyMTg3LC03LjUzOTA2IHYgNy41MzkwNiBoIC0yLjE4NzUgeiBtIDE3LjE3MTkxLC0wLjI4OTA2IHEgMi40Mzc1LDAgNC4xODc1LDEuNzY1NjMgMS43NTc4MiwxLjc2NTYyIDEuNzU3ODIsNC4zMDQ2OCAwLDIuNTE1NjMgLTEuNzM0MzgsNC4yNTc4MiAtMS43MjY1NiwxLjc0MjE4IC00LjE5NTMxLDEuNzQyMTggLTIuNTg1OTQsMCAtNC4yOTY4OCwtMS43ODkwNiAtMS43MTA5MywtMS43ODkwNiAtMS43MTA5MywtNC4yNSAwLC0xLjY0ODQ0IDAuNzk2ODcsLTMuMDMxMjUgMC43OTY4OCwtMS4zODI4MSAyLjE4NzUsLTIuMTg3NSAxLjM5ODQ0LC0wLjgxMjUgMy4wMDc4MSwtMC44MTI1IHogbSAtMC4wMjM0LDIuMTQwNjMgcSAtMS41OTM3NSwwIC0yLjY3OTY5LDEuMTA5MzcgLTEuMDg1OTQsMS4xMDkzOCAtMS4wODU5NCwyLjgyMDMxIDAsMS45MDYyNSAxLjM2NzE5LDMuMDE1NjMgMS4wNjI1LDAuODY3MTkgMi40Mzc1LDAuODY3MTkgMS41NTQ2OSwwIDIuNjQ4NDQsLTEuMTI1IDEuMDkzNzUsLTEuMTI1IDEuMDkzNzUsLTIuNzczNDQgMCwtMS42NDA2MyAtMS4xMDE1NywtMi43NzM0NCAtMS4xMDE1NiwtMS4xNDA2MiAtMi42Nzk2OCwtMS4xNDA2MiB6IG0gNy45NDUzNSwtMS44NTE1NyBoIDIuMTg3NSB2IDkuNDA2MjUgaCAzLjE4NzUgdiAyLjA4NTk0IGggLTUuMzc1IHogbSAxMi4zODI4NiwtMC4yODkwNiBxIDIuNDM3NSwwIDQuMTg3NSwxLjc2NTYzIDEuNzU3ODEsMS43NjU2MiAxLjc1NzgxLDQuMzA0NjggMCwyLjUxNTYzIC0xLjczNDM3LDQuMjU3ODIgLTEuNzI2NTcsMS43NDIxOCAtNC4xOTUzMiwxLjc0MjE4IC0yLjU4NTkzLDAgLTQuMjk2ODcsLTEuNzg5MDYgLTEuNzEwOTQsLTEuNzg5MDYgLTEuNzEwOTQsLTQuMjUgMCwtMS42NDg0NCAwLjc5Njg4LC0zLjAzMTI1IDAuNzk2ODcsLTEuMzgyODEgMi4xODc1LC0yLjE4NzUgMS4zOTg0MywtMC44MTI1IDMuMDA3ODEsLTAuODEyNSB6IG0gLTAuMDIzNCwyLjE0MDYzIHEgLTEuNTkzNzUsMCAtMi42Nzk2OSwxLjEwOTM3IC0xLjA4NTkzLDEuMTA5MzggLTEuMDg1OTMsMi44MjAzMSAwLDEuOTA2MjUgMS4zNjcxOCwzLjAxNTYzIDEuMDYyNSwwLjg2NzE5IDIuNDM3NSwwLjg2NzE5IDEuNTU0NjksMCAyLjY0ODQ0LC0xLjEyNSAxLjA5Mzc1LC0xLjEyNSAxLjA5Mzc1LC0yLjc3MzQ0IDAsLTEuNjQwNjMgLTEuMTAxNTYsLTIuNzczNDQgLTEuMTAxNTYsLTEuMTQwNjIgLTIuNjc5NjksLTEuMTQwNjIgeiBtIDE4LjU1NDczLDAuMDIzNCAtMS41MzkwNiwxLjUyMzQ0IHEgLTEuNDYwOTQsLTEuNTQ2ODcgLTMuNDA2MjUsLTEuNTQ2ODcgLTEuNjk1MzEsMCAtMi44NDM3NSwxLjEyNSAtMS4xNDA2MiwxLjEyNSAtMS4xNDA2MiwyLjczNDM3IDAsMS42NjQwNiAxLjE4NzUsMi44MjAzMSAxLjE4NzUsMS4xNTYyNSAyLjkyOTY4LDEuMTU2MjUgMS4xMzI4MiwwIDEuOTA2MjUsLTAuNDc2NTYgMC43ODEyNSwtMC40NzY1NiAxLjI1NzgyLC0xLjQ5MjE5IGggLTMuMzI4MTMgdiAtMi4wNTQ2OCBoIDUuNzgxMjUgbCAwLjAxNTYsMC40ODQzNyBxIDAsMS41MDc4MSAtMC43ODEyNSwyLjg1OTM4IC0wLjc4MTI1LDEuMzUxNTYgLTIuMDIzNDQsMi4wNjI1IC0xLjI0MjE5LDAuNzEwOTMgLTIuOTE0MDYsMC43MTA5MyAtMS43ODkwNywwIC0zLjE5NTMyLC0wLjc3MzQzIC0xLjM5ODQzLC0wLjc4MTI1IC0yLjIxODc1LC0yLjIxODc1IC0wLjgxMjUsLTEuNDM3NSAtMC44MTI1LC0zLjEwMTU3IDAsLTIuMjgxMjUgMS41MDc4MiwtMy45Njg3NSAxLjc4OTA2LC0yLjAwNzgxIDQuNjU2MjUsLTIuMDA3ODEgMS41LDAgMi44MDQ2OCwwLjU1NDY5IDEuMTAxNTcsMC40Njg3NSAyLjE1NjI1LDEuNjA5MzcgeiBtIDIuNTg1OTgsLTEuODc1IGggMi4xNzE4OCB2IDExLjQ5MjE5IGggLTIuMTcxODggeiBtIDQuNTU0NzMsMCBoIDYuMjczNDQgdiAyLjE0MDYzIGggLTQuMTAxNTYgdiAyLjA3ODEyIGggNC4xMDE1NiB2IDIuMTAxNTcgaCAtNC4xMDE1NiB2IDMuMDIzNDMgaCA0LjEwMTU2IHYgMi4xNDg0NCBoIC02LjI3MzQ0IHogbSAxNC4yNTAwNSwxLjU2MjUgLTEuNjE3MTksMS40Mjk2OSBxIC0wLjg1MTU2LC0xLjE4NzUgLTEuNzM0MzcsLTEuMTg3NSAtMC40Mjk2OSwwIC0wLjcwMzEzLDAuMjM0MzggLTAuMjczNDQsMC4yMjY1NiAtMC4yNzM0NCwwLjUxNTYyIDAsMC4yODkwNiAwLjE5NTMyLDAuNTQ2ODggMC4yNjU2MiwwLjM0Mzc1IDEuNjAxNTYsMS40NzY1NiAxLjI1LDEuMDQ2ODcgMS41MTU2MiwxLjMyMDMxIDAuNjY0MDcsMC42NzE4OCAwLjkzNzUsMS4yODkwNiAwLjI4MTI1LDAuNjA5MzggMC4yODEyNSwxLjMzNTk0IDAsMS40MTQwNiAtMC45NzY1NiwyLjMzNTk0IC0wLjk3NjU2LDAuOTIxODcgLTIuNTQ2ODcsMC45MjE4NyAtMS4yMjY1NywwIC0yLjE0MDYzLC0wLjYwMTU2IC0wLjkwNjI1LC0wLjYwMTU2IC0xLjU1NDY5LC0xLjg5MDYyIGwgMS44MzU5NCwtMS4xMDkzOCBxIDAuODI4MTMsMS41MjM0NCAxLjkwNjI1LDEuNTIzNDQgMC41NjI1LDAgMC45NDUzMSwtMC4zMjgxMyAwLjM4MjgyLC0wLjMyODEyIDAuMzgyODIsLTAuNzU3ODEgMCwtMC4zOTA2MiAtMC4yODkwNywtMC43ODEyNSAtMC4yODkwNiwtMC4zOTA2MiAtMS4yNzM0MywtMS4xOTUzMSAtMS44NzUsLTEuNTMxMjUgLTIuNDIxODgsLTIuMzU5MzggLTAuNTQ2ODcsLTAuODM1OTMgLTAuNTQ2ODcsLTEuNjY0MDYgMCwtMS4xOTUzMSAwLjkwNjI1LC0yLjA0Njg3IDAuOTE0MDYsLTAuODU5MzggMi4yNSwtMC44NTkzOCAwLjg1OTM3LDAgMS42MzI4MSwwLjM5ODQ0IDAuNzgxMjUsMC4zOTg0NCAxLjY4NzUsMS40NTMxMiB6IgogICAgICAgaWQ9InRleHQzLTItNSIKICAgICAgIHRyYW5zZm9ybT0ibWF0cml4KDAuMTc4Njc2NDEsMCwwLDAuMTMyNzYxMzUsMzIuODEwNTksNzcuODg0NTY5KSIKICAgICAgIGFyaWEtbGFiZWw9IlRFQ0hOT0xPR0lFUyIgLz4KICAgIDxwYXRoCiAgICAgICBzdHlsZT0iZm9udC13ZWlnaHQ6Ym9sZDtmb250LXNpemU6MTZweDtsaW5lLWhlaWdodDoxLjI7Zm9udC1mYW1pbHk6J0NlbnR1cnkgR290aGljJzstaW5rc2NhcGUtZm9udC1zcGVjaWZpY2F0aW9uOidDZW50dXJ5IEdvdGhpYyBCb2xkJztsZXR0ZXItc3BhY2luZzotMC4yMjMzMjVweDt3aGl0ZS1zcGFjZTpwcmU7c3Ryb2tlLWxpbmVjYXA6cm91bmQ7cGFpbnQtb3JkZXI6ZmlsbCBtYXJrZXJzIHN0cm9rZSIKICAgICAgIGQ9Im0gMzI4LjE5OTIyLDExMy45ODE0NiBoIDIuMzIwMzEgcSAxLjg4MjgxLDAgMi43MTA5NCwwLjM1MTU3IDAuODM1OTQsMC4zNDM3NSAxLjMxMjUsMS4xMjUgMC40ODQzNywwLjc3MzQzIDAuNDg0MzcsMS44NTkzNyAwLDEuMjAzMTMgLTAuNjMyODEsMiAtMC42MjUsMC43OTY4OCAtMS43MDMxMiwxLjEwOTM4IC0wLjYzMjgyLDAuMTc5NjggLTIuMzA0NjksMC4xNzk2OCB2IDQuODY3MTkgaCAtMi4xODc1IHogbSAyLjE4NzUsNC40OTIxOSBoIDAuNjk1MzEgcSAwLjgyMDMxLDAgMS4xNDA2MywtMC4xMTcxOSAwLjMyMDMxLC0wLjExNzE4IDAuNSwtMC4zODI4MSAwLjE4NzUsLTAuMjczNDQgMC4xODc1LC0wLjY1NjI1IDAsLTAuNjY0MDYgLTAuNTE1NjMsLTAuOTY4NzUgLTAuMzc1LC0wLjIyNjU2IC0xLjM5MDYyLC0wLjIyNjU2IGggLTAuNjE3MTkgeiBtIDUuNjgyOTIsLTQuNDkyMTkgaCAyLjI1IGwgMi44OTA2Myw4LjE2NDA3IDIuOTI5NjksLTguMTY0MDcgaCAyLjI1IGwgLTQuMTQwNjMsMTEuNDkyMTkgaCAtMi4xMDkzNyB6IG0gMTAuNzIxOTksMCBoIDYuMzUxNTYgdiAyLjE1NjI1IGggLTIuMDkzNzUgdiA5LjMzNTk0IGggLTIuMjE4NzUgdiAtOS4zMzU5NCBoIC0yLjAzOTA2IHoiCiAgICAgICBpZD0idGV4dDEiCiAgICAgICB0cmFuc2Zvcm09Im1hdHJpeCgwLjE3ODY3NjQxLDAsMCwwLjEzMjc2MTM1LDU0LjIwNjg3Miw3Ny44ODQ1NjkpIgogICAgICAgYXJpYS1sYWJlbD0iUFZUIiAvPgogICAgPHBhdGgKICAgICAgIHN0eWxlPSJmb250LXdlaWdodDpib2xkO2ZvbnQtc2l6ZToxNnB4O2xpbmUtaGVpZ2h0OjEuMjtmb250LWZhbWlseTonQ2VudHVyeSBHb3RoaWMnOy1pbmtzY2FwZS1mb250LXNwZWNpZmljYXRpb246J0NlbnR1cnkgR290aGljIEJvbGQnO2xldHRlci1zcGFjaW5nOi0wLjIyMzMyNXB4O3doaXRlLXNwYWNlOnByZTtzdHJva2UtbGluZWNhcDpyb3VuZDtwYWludC1vcmRlcjpmaWxsIG1hcmtlcnMgc3Ryb2tlIgogICAgICAgZD0ibSAzMjguMjA3MDMsMTEzLjk4MTQ2IGggMi4xODc1IHYgOS40MDYyNSBoIDMuMTg3NSB2IDIuMDg1OTQgaCAtNS4zNzUgeiBtIDUuNjgyOTMsMCBoIDYuMzUxNTYgdiAyLjE1NjI1IGggLTIuMDkzNzUgdiA5LjMzNTk0IGggLTIuMjE4NzUgdiAtOS4zMzU5NCBoIC0yLjAzOTA2IHogbSA3LjYzNjA1LDAgaCAyLjU5Mzc1IHEgMi41MDc4MSwwIDMuNzI2NTYsMC42MjUgMS4yMTg3NSwwLjYxNzE5IDIuMDA3ODEsMi4wMTU2MyAwLjc4OTA2LDEuMzk4NDQgMC43ODkwNiwzLjI2NTYyIDAsMS4zMjgxMyAtMC40NDUzMSwyLjQ0NTMyIC0wLjQzNzUsMS4xMDkzNyAtMS4yMTg3NSwxLjg0Mzc1IC0wLjc3MzQ0LDAuNzM0MzcgLTEuNjc5NjksMS4wMTU2MiAtMC45MDYyNSwwLjI4MTI1IC0zLjE0MDYyLDAuMjgxMjUgaCAtMi42MzI4MSB6IG0gMi4xNzk2OCwyLjEwOTM4IHYgNy4yNDIxOSBoIDEuMDE1NjMgcSAxLjUsMCAyLjE3MTg3LC0wLjM0Mzc1IDAuNjc5NjksLTAuMzQzNzUgMS4xMDkzOCwtMS4xNTYyNSAwLjQyOTY5LC0wLjgxMjUgMC40Mjk2OSwtMiAwLC0xLjgyODEzIC0xLjAyMzQ0LC0yLjgzNTk0IC0wLjkyMTg4LC0wLjkwNjI1IC0yLjk2MDk0LC0wLjkwNjI1IHoiCiAgICAgICBpZD0idGV4dDMiCiAgICAgICB0cmFuc2Zvcm09Im1hdHJpeCgwLjE3ODY3NjQxLDAsMCwwLjEzMjc2MTM1LDU5LjQ2OTQ3Niw3Ny44ODQ1NjkpIgogICAgICAgYXJpYS1sYWJlbD0iTFREIiAvPgogIDwvZz4KPC9zdmc+Cg==" alt="Oceanapps" class="h-7 w-auto">
+        </a>
+
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../oceanapps-products/OceanappsProducts.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Products</span>
+          </a>
+          <a href="../oceanapps-trainings/OceanappsTrainings.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Trainings</span>
+          </a>
+          <a href="../oceanapps-collaborations/OceanappsCollaborations.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Collaborations</span>
+          </a>
+          <a href="../oceanapps-contact/OceanappsContact.html" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-secondary -->
+          <a href="../oceanapps-login/OceanappsLogin.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Login</span>
+          </a>
+
+          <!-- COMPONENT: button-primary -->
+          <a href="../oceanapps-contact/OceanappsContact.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary focus-visible:ring-offset-2 transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Request Demo</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Help Center Search Hero -->
+      <section class="py-section bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="max-w-4xl mx-auto px-gutter-lg text-center flex flex-col items-center gap-gutter-lg">
+
+          <div class="flex flex-col items-center gap-gutter-md">
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">support_agent</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Help Center</span>
+            </div>
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              How can we help you today?
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-2xl text-pretty">
+              Search deployment guides, calibration runbooks, and troubleshooting for Industrial Automation, Machine Vision, Industrial Tracking, Custom Hardware &amp; IoT, and campus platforms.
+            </p>
+          </div>
+
+          <!-- Search Box -->
+          <div class="w-full max-w-2xl flex flex-col gap-3">
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-light-outline text-[20px] absolute left-4 pointer-events-none" aria-hidden="true">search</span>
+              <label for="help-search" class="sr-only">Search help articles and FAQs</label>
+              <input id="help-search" type="search" placeholder="Search Industry ERP, camera calibration, barcode tracking, Modbus gateways..." class="w-full rounded-md bg-light-surface border border-light-outline-variant pl-11 pr-4 py-3.5 font-body text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+
+            <!-- Quick Search Pills -->
+            <div class="flex flex-wrap items-center justify-center gap-2">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Popular:</span>
+              <button type="button" data-quick-query="Industry ERP" class="quick-pill px-3 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-sm">Industrial Automation</span>
+              </button>
+              <button type="button" data-quick-query="Machine Vision" class="quick-pill px-3 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-sm">Machine Vision</span>
+              </button>
+              <button type="button" data-quick-query="genealogy" class="quick-pill px-3 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-sm">Industrial Tracking</span>
+              </button>
+              <button type="button" data-quick-query="gateway" class="quick-pill px-3 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-sm">Custom Hardware &amp; IoT</span>
+              </button>
+              <button type="button" data-quick-query="Edu ERP" class="quick-pill px-3 py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+                <span data-design-text-token="label-sm">Campus Platforms</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Topic Directory (Priority Industrial Solutions + Campus Platforms) -->
+      <section class="py-section border-b border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">menu_book</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Knowledge Base</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                Browse by solution &amp; platform
+              </h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-md text-pretty">
+              Engineering documentation for plant supervisors, automation leads, quality teams, and campus coordinators.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+
+            <!-- Priority 1: Industrial Automation -->
+            <!-- COMPONENT: card-interactive -->
+            <button type="button" data-topic-filter="automation" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="topic-card h-full text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-3">
+                <div class="w-10 h-10 rounded-lg bg-light-secondary-container border border-light-primary/20 text-light-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">precision_manufacturing</span>
+                </div>
+                <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface text-balance">
+                  Industrial Automation
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Multi-plant Industry ERP, work orders, BOM revisions, PLC sync, and dispatch workflows.
+                </p>
+              </div>
+              <div class="inline-flex items-center gap-1.5 font-mono text-mono-sm text-light-primary tabular-nums">
+                <span data-design-text-token="mono-sm">8 guides</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </div>
+            </button>
+
+            <!-- Priority 2: Machine Vision -->
+            <!-- COMPONENT: card-interactive -->
+            <button type="button" data-topic-filter="vision" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="topic-card h-full text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-3">
+                <div class="w-10 h-10 rounded-lg bg-light-tertiary-container border border-light-tertiary/20 text-light-on-tertiary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">center_focus_strong</span>
+                </div>
+                <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">
+                  Machine Vision
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Camera lighting calibration, surface defect thresholds, OCR reads, and PLC reject triggers.
+                </p>
+              </div>
+              <div class="inline-flex items-center gap-1.5 font-mono text-mono-sm text-light-primary tabular-nums">
+                <span data-design-text-token="mono-sm">6 guides</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </div>
+            </button>
+
+            <!-- Priority 3: Industrial Tracking -->
+            <!-- COMPONENT: card-interactive -->
+            <button type="button" data-topic-filter="tracking" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="topic-card h-full text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-3">
+                <div class="w-10 h-10 rounded-lg bg-light-secondary-container border border-light-primary/20 text-light-primary flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">qr_code_scanner</span>
+                </div>
+                <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">
+                  Industrial Tracking
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  1D/2D barcode &amp; QR bin scanning, batch genealogy, WIP routing, and weighbridge sync.
+                </p>
+              </div>
+              <div class="inline-flex items-center gap-1.5 font-mono text-mono-sm text-light-primary tabular-nums">
+                <span data-design-text-token="mono-sm">6 guides</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </div>
+            </button>
+
+            <!-- Priority 4: Custom Hardware & IoT -->
+            <!-- COMPONENT: card-interactive -->
+            <button type="button" data-topic-filter="iot" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="topic-card h-full text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-3">
+                <div class="w-10 h-10 rounded-lg bg-light-tertiary-container border border-light-tertiary/20 text-light-on-tertiary-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">developer_board</span>
+                </div>
+                <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface text-balance">
+                  Custom Hardware &amp; IoT
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  DIN-rail Modbus/CAN gateways, sensor calibration, OTA firmware, and offline buffering.
+                </p>
+              </div>
+              <div class="inline-flex items-center gap-1.5 font-mono text-mono-sm text-light-primary tabular-nums">
+                <span data-design-text-token="mono-sm">7 guides</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </div>
+            </button>
+
+            <!-- Topic 5: Campus Edu ERP -->
+            <!-- COMPONENT: card-interactive -->
+            <button type="button" data-topic-filter="campus" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="topic-card h-full text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-3">
+                <div class="w-10 h-10 rounded-lg bg-light-surface-container border border-light-outline-variant text-light-on-surface flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">account_balance</span>
+                </div>
+                <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">
+                  Campus Edu ERP
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  7-day campus rollout, role permissions, attendance rosters, and exam cell exports.
+                </p>
+              </div>
+              <div class="inline-flex items-center gap-1.5 font-mono text-mono-sm text-light-primary tabular-nums">
+                <span data-design-text-token="mono-sm">5 guides</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </div>
+            </button>
+
+            <!-- Topic 6: SkillUp & Assessments -->
+            <!-- COMPONENT: card-interactive -->
+            <button type="button" data-topic-filter="campus" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="topic-card h-full text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-3">
+                <div class="w-10 h-10 rounded-lg bg-light-surface-container border border-light-outline-variant text-light-on-surface flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">terminal</span>
+                </div>
+                <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">
+                  SkillUp &amp; Assessments
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Hallticket sign-in, timed mock tests, coding editor tips, and instant scorecards.
+                </p>
+              </div>
+              <div class="inline-flex items-center gap-1.5 font-mono text-mono-sm text-light-primary tabular-nums">
+                <span data-design-text-token="mono-sm">4 guides</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </div>
+            </button>
+
+            <!-- Topic 7: OceanApps LMS -->
+            <!-- COMPONENT: card-interactive -->
+            <button type="button" data-topic-filter="campus" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="topic-card h-full text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-3">
+                <div class="w-10 h-10 rounded-lg bg-light-surface-container border border-light-outline-variant text-light-on-surface flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">school</span>
+                </div>
+                <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">
+                  OceanApps LMS
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  Google verification, bootcamp enrollments, mentor reviews, and internship records.
+                </p>
+              </div>
+              <div class="inline-flex items-center gap-1.5 font-mono text-mono-sm text-light-primary tabular-nums">
+                <span data-design-text-token="mono-sm">4 guides</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </div>
+            </button>
+
+            <!-- Topic 8: Billing & Enterprise SLAs -->
+            <!-- COMPONENT: card-interactive -->
+            <button type="button" data-topic-filter="billing" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="topic-card h-full text-left bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-4 hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-3">
+                <div class="w-10 h-10 rounded-lg bg-light-surface-container border border-light-outline-variant text-light-on-surface flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span>
+                </div>
+                <h3 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">
+                  Billing &amp; Enterprise SLAs
+                </h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant text-pretty">
+                  On-site commissioning, AMC contracts, campus MOUs, and digital fee receipts.
+                </p>
+              </div>
+              <div class="inline-flex items-center gap-1.5 font-mono text-mono-sm text-light-primary tabular-nums">
+                <span data-design-text-token="mono-sm">4 guides</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_forward</span>
+              </div>
+            </button>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Filterable Frequently Asked Questions -->
+      <section id="faq-section" class="py-section bg-light-surface-container-lowest border-b border-light-outline-variant">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-2">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[16px] text-light-primary" aria-hidden="true">help</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Common Answers</span>
+              </div>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">
+                Questions &amp; answers
+              </h2>
+              <p id="faq-status" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Showing 10 common answers across all platforms.
+              </p>
+            </div>
+
+            <!-- COMPONENT: tabs-horizontal -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" role="tablist" aria-label="Filter FAQs by product" class="inline-flex flex-wrap items-center gap-1 p-1 bg-light-surface-container rounded border border-light-outline-variant self-start md:self-auto">
+              <button type="button" role="tab" aria-selected="true" data-faq-tab="all" class="faq-tab px-3.5 py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">All Topics</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-faq-tab="skillup" class="faq-tab px-3.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-lowest font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">SkillUp</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-faq-tab="lms" class="faq-tab px-3.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-lowest font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">LMS</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-faq-tab="erp" class="faq-tab px-3.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-lowest font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Edu ERP</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-faq-tab="industrial" class="faq-tab px-3.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-lowest font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Industrial</span>
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-faq-tab="billing" class="faq-tab px-3.5 py-2 rounded-sm text-light-on-surface-variant hover:text-light-on-surface hover:bg-light-surface-container-lowest font-label text-label-lg transition-colors duration-state-change">
+                <span data-design-text-token="label-lg">Billing</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- FAQ Accordion List -->
+          <div id="faq-list" class="grid grid-cols-1 gap-gutter-md">
+
+            <details open data-faq-category="skillup" class="faq-item group bg-light-surface border border-light-outline-variant rounded-md p-6">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                <div class="flex items-center gap-3">
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-sm bg-light-secondary-container border border-light-primary/20 text-light-primary font-label text-label-sm shrink-0">SkillUp</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                    How do I sign in to SkillUp with my hallticket number?
+                  </h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-4 pt-4 border-t border-light-outline-variant text-pretty">
+                Visit the SkillUp login page and enter your registered campus email or university hallticket number along with the temporary password shared by your placement cell. You can update your password after your first sign-in.
+              </p>
+            </details>
+
+            <details data-faq-category="lms" class="faq-item group bg-light-surface border border-light-outline-variant rounded-md p-6">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                <div class="flex items-center gap-3">
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-sm bg-light-tertiary-container border border-light-tertiary/20 text-light-on-tertiary-container font-label text-label-sm shrink-0">OceanApps LMS</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                    Which portal should I use: SkillUp or OceanApps LMS?
+                  </h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-4 pt-4 border-t border-light-outline-variant text-pretty">
+                Use SkillUp for timed mock tests, aptitude drills, and coding assessments. Use OceanApps LMS (with Google verification) to enroll in mentor-guided courses, bootcamps, and short or summer internships.
+              </p>
+            </details>
+
+            <details data-faq-category="industrial" class="faq-item group bg-light-surface border border-light-outline-variant rounded-md p-6">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                <div class="flex items-center gap-3">
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-sm bg-light-secondary-container border border-light-primary/20 text-light-primary font-label text-label-sm shrink-0">Industry ERP</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                    How does Industry ERP connect production orders with inventory and dispatch?
+                  </h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-4 pt-4 border-t border-light-outline-variant text-pretty">
+                Work orders automatically reserve raw material stock against your bill of materials, log stage-wise WIP completions from shop-floor terminals, and post finished-goods receipts directly into GST-ready dispatch schedules.
+              </p>
+            </details>
+
+            <details data-faq-category="industrial" class="faq-item group bg-light-surface border border-light-outline-variant rounded-md p-6">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                <div class="flex items-center gap-3">
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-sm bg-light-tertiary-container border border-light-tertiary/20 text-light-on-tertiary-container font-label text-label-sm shrink-0">Machine Vision</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                    How are Machine Vision cameras calibrated on existing production lines?
+                  </h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-4 pt-4 border-t border-light-outline-variant text-pretty">
+                Our engineers mount structured LED lighting and industrial GigE/USB3 cameras above your conveyor or inspection station, capture a baseline golden-sample set, and tune pass/reject thresholds directly on the edge compute unit without halting production.
+              </p>
+            </details>
+
+            <details data-faq-category="industrial" class="faq-item group bg-light-surface border border-light-outline-variant rounded-md p-6">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                <div class="flex items-center gap-3">
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-sm bg-light-secondary-container border border-light-primary/20 text-light-primary font-label text-label-sm shrink-0">Industrial Tracking</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                    How does Industrial Tracking maintain lot genealogy across shifts and warehouses?
+                  </h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-4 pt-4 border-t border-light-outline-variant text-pretty">
+                Every raw material inward lot, WIP bin, and finished pallet receives a serialized 1D/2D DataMatrix or QR code. Handheld and fixed-mount scanners record station handoffs in real time, giving you instant forward and backward batch recall.
+              </p>
+            </details>
+
+            <details data-faq-category="industrial" class="faq-item group bg-light-surface border border-light-outline-variant rounded-md p-6">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                <div class="flex items-center gap-3">
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-sm bg-light-tertiary-container border border-light-tertiary/20 text-light-on-tertiary-container font-label text-label-sm shrink-0">Custom Hardware &amp; IoT</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                    How do Custom Hardware &amp; IoT gateways handle plant Wi-Fi or LTE dropouts?
+                  </h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-4 pt-4 border-t border-light-outline-variant text-pretty">
+                DIN-rail IoT gateways poll Modbus RTU/TCP, CAN bus, and PLC registers locally, buffer timestamped telemetry in onboard flash during network drops, and sync automatically over encrypted MQTT/REST once connectivity returns.
+              </p>
+            </details>
+
+            <details data-faq-category="billing" class="faq-item group bg-light-surface border border-light-outline-variant rounded-md p-6">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                <div class="flex items-center gap-3">
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-light-on-surface font-label text-label-sm shrink-0">Billing</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                    How does two-step fee payment work for bootcamps and internships?
+                  </h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-4 pt-4 border-t border-light-outline-variant text-pretty">
+                Eligible long-term tracks and summer internships allow you to reserve your cohort seat with an initial registration installment and complete the remaining fee before mid-program project reviews. Receipts are generated automatically in your LMS account.
+              </p>
+            </details>
+
+            <details data-faq-category="erp" class="faq-item group bg-light-surface border border-light-outline-variant rounded-md p-6">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                <div class="flex items-center gap-3">
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-sm bg-light-secondary-container border border-light-primary/20 text-light-primary font-label text-label-sm shrink-0">Edu ERP</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                    What is included in the 7-day campus Edu ERP rollout?
+                  </h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-4 pt-4 border-t border-light-outline-variant text-pretty">
+                Our Kakinada implementation team imports your student and faculty CSV rosters, configures role-aware access for principals, HODs, exam cells, and finance, and runs a live faculty orientation within seven working days.
+              </p>
+            </details>
+
+            <details data-faq-category="skillup" class="faq-item group bg-light-surface border border-light-outline-variant rounded-md p-6">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                <div class="flex items-center gap-3">
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-sm bg-light-secondary-container border border-light-primary/20 text-light-primary font-label text-label-sm shrink-0">SkillUp</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                    What happens if my browser disconnects during a timed SkillUp test?
+                  </h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-4 pt-4 border-t border-light-outline-variant text-pretty">
+                Your answers and code snapshots are saved automatically every few seconds. Reopen the test using the same hallticket session, or ask your campus test coordinator to approve a resume token if the window locked.
+              </p>
+            </details>
+
+            <details data-faq-category="billing" class="faq-item group bg-light-surface border border-light-outline-variant rounded-md p-6">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none">
+                <div class="flex items-center gap-3">
+                  <span data-design-text-token="label-sm" class="px-2.5 py-0.5 rounded-sm bg-light-surface-container border border-light-outline-variant text-light-on-surface font-label text-label-sm shrink-0">Billing</span>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">
+                    How can our college request a campus MOU or bulk student licenses?
+                  </h3>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] shrink-0" aria-hidden="true">expand_more</span>
+              </summary>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-4 pt-4 border-t border-light-outline-variant text-pretty">
+                Reach out via WhatsApp or email info@oceanapps.in with your institution name and batch size. We schedule a 30-minute walkthrough and share a tailored MOU proposal for Edu ERP, SkillUp, or joint workshops.
+              </p>
+            </details>
+
+          </div>
+
+          <p id="faq-empty" hidden data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant bg-light-surface border border-light-outline-variant rounded-md p-6 text-center">
+            No matching guides found. Try clearing your search or contact our support team below.
+          </p>
+
+        </div>
+      </section>
+
+      <!-- Support Channels + Dual Portals -->
+      <section id="support-channels" class="py-section">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+            <div class="lg:col-span-5 bg-light-surface-container-low border border-light-outline-variant rounded-lg p-6 md:p-8 flex flex-col justify-between gap-4">
+              <div class="flex flex-col gap-2">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary uppercase tracking-wider">Direct Support</span>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Still need a hand?</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Our Kakinada support desk helps students, placement cells, and campus admins Monday through Friday.
+                </p>
+              </div>
+              <div class="flex flex-col gap-2 pt-4 border-t border-light-outline-variant">
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">+91 63094 45524</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">info@oceanapps.in · 10:00–18:00 IST</span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 bg-light-primary text-light-on-primary rounded-lg p-6 md:p-8 flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-2">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container uppercase tracking-wider">Fastest Response</span>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-primary text-balance">
+                  Message Oceanapps on WhatsApp or open a ticket
+                </h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container text-pretty">
+                  Get quick help with hallticket resets, LMS cohort access, or scheduling a 30-minute campus ERP walkthrough.
+                </p>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <!-- COMPONENT: button-with-icon -->
+                <a href="https://wa.me/916309445524" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-light-surface-container-lowest text-light-primary font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-on-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Chat on WhatsApp</span>
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">north_east</span>
+                </a>
+                <a href="../oceanapps-contact/OceanappsContact.html" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded border border-light-on-primary-container text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-on-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Open Contact Form</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Portal Sign-In -->
+          <div id="portals" class="flex flex-col gap-gutter-md">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">
+              Choose your portal to sign in
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+              <!-- COMPONENT: card-interactive -->
+              <a href="https://skillup.oceanapps.in/login" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-2 hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+                <header class="flex items-center justify-between">
+                  <h4 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">SkillUp Portal</h4>
+                  <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">north_east</span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Sign in with your email or hallticket number for mock tests, coding practice, and instant score analytics.
+                </p>
+              </a>
+
+              <!-- COMPONENT: card-interactive -->
+              <a href="https://lms.oceanapps.in/public/login.php" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-2 hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+                <header class="flex items-center justify-between">
+                  <h4 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">OceanApps LMS</h4>
+                  <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">north_east</span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Enroll in mentor-guided courses, bootcamps, and short or summer internships with Google verification.
+                </p>
+              </a>
+
+              <!-- COMPONENT: card-interactive -->
+              <a href="../oceanapps-login/OceanappsLogin.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-md p-6 flex flex-col justify-between gap-2 hover:border-light-primary hover:bg-light-surface-container-low focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary transition-colors duration-state-change">
+                <header class="flex items-center justify-between">
+                  <h4 data-design-text-token="headline-sm" class="font-title text-headline-sm text-light-on-surface">Enterprise &amp; Edu ERP</h4>
+                  <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">north_east</span>
+                </header>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Access plant production dashboards, inventory tracking, and campus administration workspaces.
+                </p>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer (Matched App Shell) -->
+    <footer id="contact" class="bg-light-surface-container-low border-t border-light-outline-variant py-12">
+      <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+        <div class="flex flex-col gap-2">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Oceanapps Technologies</span>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+            Enterprise software, machine vision, industrial automation, and campus platforms.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface uppercase tracking-wider">Products</span>
+          <a href="../oceanapps-erp/OceanappsEduErp.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Edu ERP</a>
+          <a href="https://skillup.oceanapps.in/login" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">SkillUp</a>
+          <a href="https://lms.oceanapps.in/public/login.php" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">OceanApps LMS</a>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface uppercase tracking-wider">Solutions</span>
+          <a href="../oceanapps-machine-vision/OceanappsMachineVision.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Machine Vision</a>
+          <a href="../oceanapps-industrial-tracking/OceanappsIndustrialTracking.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Industrial Tracking</a>
+          <a href="../oceanapps-custom-hardware/OceanappsCustomHardware.html" class="font-body text-body-sm text-light-on-surface-variant hover:text-light-primary">Custom Hardware &amp; IoT</a>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface uppercase tracking-wider">Contact</span>
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface tabular-nums">+91 63094 45524</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">info@oceanapps.in</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">WhatsApp Support &amp; Demo Scheduling</span>
+        </div>
+      </div>
+      <div class="max-w-6xl mx-auto px-gutter-lg mt-10 pt-6 border-t border-light-outline-variant flex flex-col sm:flex-row items-center justify-between gap-2">
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">© 2026 Oceanapps Technologies. All rights reserved.</span>
+        <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Terms &amp; Conditions · Privacy Policy</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var searchInput = document.getElementById('help-search');
+      var quickPills = document.querySelectorAll('.quick-pill');
+      var topicCards = document.querySelectorAll('.topic-card');
+      var faqTabs = document.querySelectorAll('.faq-tab');
+      var faqItems = document.querySelectorAll('.faq-item');
+      var faqStatus = document.getElementById('faq-status');
+      var faqEmpty = document.getElementById('faq-empty');
+      var activeCategory = 'all';
+
+      function setActiveTab(category) {
+        activeCategory = category;
+        faqTabs.forEach(function (t) {
+          var isMatch = t.getAttribute('data-faq-tab') === category;
+          t.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+          if (isMatch) {
+            t.classList.add('bg-light-primary', 'text-light-on-primary');
+            t.classList.remove('text-light-on-surface-variant', 'hover:text-light-on-surface', 'hover:bg-light-surface-container-lowest');
+          } else {
+            t.classList.remove('bg-light-primary', 'text-light-on-primary');
+            t.classList.add('text-light-on-surface-variant', 'hover:text-light-on-surface', 'hover:bg-light-surface-container-lowest');
+          }
+        });
+        applyFilters();
+      }
+
+      function applyFilters() {
+        var query = (searchInput ? searchInput.value : '').trim().toLowerCase();
+        var visible = 0;
+
+        faqItems.forEach(function (item) {
+          var catMatch = activeCategory === 'all' || item.getAttribute('data-faq-category') === activeCategory;
+          var textMatch = !query || item.textContent.toLowerCase().indexOf(query) !== -1;
+          var show = catMatch && textMatch;
+          item.hidden = !show;
+          if (show) {
+            visible++;
+            if (query) item.open = true;
+          }
+        });
+
+        if (faqEmpty) faqEmpty.hidden = visible > 0;
+        if (faqStatus) {
+          faqStatus.textContent = 'Showing ' + visible + ' ' + (visible === 1 ? 'answer' : 'answers') + (query ? ' matching "' + searchInput.value.trim() + '".' : ' across selected topics.');
+        }
+      }
+
+      faqTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          setActiveTab(tab.getAttribute('data-faq-tab'));
+        });
+      });
+
+      topicCards.forEach(function (card) {
+        card.addEventListener('click', function () {
+          setActiveTab(card.getAttribute('data-topic-filter'));
+          var faqSec = document.getElementById('faq-section');
+          if (faqSec) faqSec.scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+      quickPills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          if (searchInput) {
+            searchInput.value = pill.getAttribute('data-quick-query');
+            setActiveTab('all');
+            var faqSec = document.getElementById('faq-section');
+            if (faqSec) faqSec.scrollIntoView({ behavior: 'smooth' });
+          }
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', applyFilters);
+      }
+    })();
+  </script>
+
+
+</body></html>

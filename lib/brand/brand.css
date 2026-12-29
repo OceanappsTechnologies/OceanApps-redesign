@@ -1,0 +1,136 @@
+
+.trust-section {
+  width: 100%;
+  /* Shorthand: top | right | bottom | left */
+padding: 5px 0 0 0;
+  overflow: hidden;
+  background: #ffffff;
+ 
+}
+
+
+
+
+
+.trust-heading p {
+  color: #667085;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.trust-slider {
+  width: 100%;
+  overflow: hidden;
+
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 8%,
+    #000 92%,
+    transparent
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    #000 8%,
+    #000 92%,
+    transparent
+  );
+}
+
+.trust-track {
+  display: flex;
+  width: max-content;
+}
+
+.trust-group {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 55px;
+  padding-right: 50px;
+  animation: trust-scroll 35s linear infinite;
+}
+
+.trust-logo {
+  width: 145px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.trust-logo img {
+  max-width: 125px;
+  max-height: 65px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: 0.65;
+  transition: all 0.3s ease;
+}
+
+.trust-logo:hover img {
+  filter: grayscale(0%);
+  opacity: 1;
+  transform: scale(1.08);
+}
+
+.trust-slider:hover .trust-group {
+  animation-play-state: paused;
+}
+
+@keyframes trust-scroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+@media (max-width: 768px) {
+  .oa-container {
+    width: min(calc(100% - 32px), var(--oa-container, 1280px));
+  }
+
+  .trust-section {
+    padding: 60px 0;
+  }
+
+  .trust-heading {
+    margin-bottom: 32px;
+  }
+
+  .trust-heading p {
+    font-size: 14px;
+    padding: 0 12px;
+  }
+
+  .trust-group {
+    gap: 30px;
+    padding-right: 30px;
+    animation-duration: 28s;
+  }
+
+  .trust-logo {
+    width: 110px;
+    height: 75px;
+  }
+
+  .trust-logo img {
+    max-width: 95px;
+    max-height: 50px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trust-group {
+    animation: none;
+  }
+}
