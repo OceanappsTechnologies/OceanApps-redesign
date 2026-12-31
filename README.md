@@ -4,8 +4,7 @@ A multi-page static website for **Oceanapps Technologies**, presenting the compa
 
 <p align="center">
   <a href="https://oceanappstechnologies.github.io/OceanApps-redesign/">
-    <img src="https://img.shields.io/badge/Live%20Preview-Visit%20Website-018DFF?style=for-the-badge" alt="Live Preview">
-  </a>
+<img src="https://img.shields.io/badge/🚀_Visit_ShopNest-Live_Demo-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit ShopNest Live Website">  </a>
 </p>
 
 
