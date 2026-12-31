@@ -3,7 +3,7 @@
 A multi-page static website for **Oceanapps Technologies**, presenting the company's enterprise software, industrial automation, machine vision, custom IoT hardware, education products, training programs, careers, and institutional partnerships.
 
 The site provides product and service discovery, direct demo inquiries, portal entry points, company information, customer stories, an FAQ/help center, and career applications.
-
+🚀 Live Website: [View Website](https://username.github.io/OceanApps/)
 ## Table of Contents
 
 - [Project Overview](#project-overview)
