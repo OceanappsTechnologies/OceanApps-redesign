@@ -3,13 +3,13 @@
 A multi-page static website for **Oceanapps Technologies**, presenting the company's enterprise software, industrial automation, machine vision, custom IoT hardware, education products, training programs, careers, and institutional partnerships.
 
 <p align="center">
-  <a href="[https://username.github.io/OceanApps/](https://oceanappstechnologies.github.io/OceanApps-redesign/)">
+  <a href="https://oceanappstechnologies.github.io/OceanApps-redesign/">
     <img src="https://img.shields.io/badge/Live%20Preview-Visit%20Website-018DFF?style=for-the-badge" alt="Live Preview">
   </a>
 </p>
 
 
-🚀 Live Website: [View Website]([https://username.github.io/OceanApps/](https://oceanappstechnologies.github.io/OceanApps-redesign/))
+🚀 Live Website: [View Website](https://oceanappstechnologies.github.io/OceanApps-redesign/)
 ## Table of Contents
 
 - [Project Overview](#project-overview)
