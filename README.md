@@ -2,13 +2,7 @@
 
 A multi-page static website for **Oceanapps Technologies**, presenting the company's enterprise software, industrial automation, machine vision, custom IoT hardware, education products, training programs, careers, and institutional partnerships.
 
-<p align="center">
-  <a href="https://oceanappstechnologies.github.io/OceanApps-redesign/">
-<img src="https://img.shields.io/badge/🚀_Visit_OceanApps-Live_Demo-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit ShopNest Live Website">  </a>
-</p>
 
-
-🚀 Live Website: [View Website](https://oceanappstechnologies.github.io/OceanApps-redesign/)
 ## Table of Contents
 
 - [Project Overview](#project-overview)
